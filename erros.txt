@@ -1,0 +1,7 @@
+O HTML não está linkado com o script.js
+Nas linhas 1 e 2 do script.js, a palavra "id" está escrita de um jeito diferente ("id" e "ID")
+Na linha 16, está escrito apenas "catch", mas o correto é "catch(erro)"
+Nas linhas 8, 13 e 16 está escrito com aspas simples, mas correto é aspas duplas
+Na linha 13, "post.titulo" (em portugues), o correto é "post.title"
+Está faltando o async
+Na linha 11, falta parenteses em resposta.json
